@@ -1,0 +1,7 @@
+{
+  "name": "mychatapp",
+  "version": "1.0.0",
+  "description": "Test package.json for Node.js scripts",
+  "main": "server.mjs",
+  "type": "module"
+}

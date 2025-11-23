@@ -1,0 +1,7 @@
+prophet
+pandas
+numpy
+matplotlib
+scikit-learn
+plotly
+cmdstanpy
